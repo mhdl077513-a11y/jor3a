@@ -1,0 +1,3 @@
+# Default rules for Dart.
+# See https://dart.dev/guides/language/effective-dart
+include: package:flutter_lints/flutter.yaml
